@@ -1,0 +1,50 @@
+{
+  "$rule": "Thuật ngữ kỹ thuật giữ nguyên tiếng Anh khi bản gốc có từ tương ứng. Mục dạng object có \"except\" là các regex miễn trừ (khi từ mang nghĩa khác).",
+  "terms": [
+    "agent",
+    "subagent",
+    "worktree",
+    "commit",
+    "pull request",
+    "merge request",
+    {
+      "term": "prompt",
+      "except": [
+        "\\bprompted\\b",
+        "\\bit prompts\\b",
+        "\\bprompts for\\b",
+        "^Prompt before",
+        "permission prompts?\\b",
+        "Command Prompt",
+        "CMD Prompt",
+        "Persistent prompt",
+        "update prompt",
+        "stopped at a prompt",
+        "prompt commands",
+        "\\bprompting\\b"
+      ]
+    },
+    "skill",
+    "hook",
+    "webhook",
+    "daemon",
+    "sandbox",
+    "payload",
+    "endpoint",
+    "artifact",
+    "plugin",
+    "terminal",
+    "token",
+    "secret",
+    "orca",
+    "emoji",
+    "model",
+    "merge",
+    "workspace",
+    "repo",
+    { "term": "issue", "except": ["[Ff]ix the issue"] },
+    "diff",
+    "markdown",
+    "runtime"
+  ]
+}

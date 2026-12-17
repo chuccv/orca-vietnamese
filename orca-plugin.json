@@ -1,0 +1,24 @@
+{
+  "manifestVersion": 2,
+  "execution": "data",
+  "id": "vietnamese",
+  "name": "Tiếng Việt cho Orca",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "Gói ngôn ngữ tiếng Việt cho Orca: giao diện tự nhiên cho lập trình viên, giữ nguyên thuật ngữ kỹ thuật. Chỉ dữ liệu, không chạy mã và không cần quyền truy cập.",
+  "author": {
+    "name": "chuccv"
+  },
+  "engines": {
+    "orca": ">=1.4.312"
+  },
+  "contributes": {
+    "languagePacks": [
+      {
+        "locale": "vi-VN",
+        "path": "locales/vi-VN.json",
+        "displayName": "Tiếng Việt"
+      }
+    ]
+  }
+}
