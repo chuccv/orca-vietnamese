@@ -21,7 +21,9 @@
         "update prompt",
         "stopped at a prompt",
         "prompt commands",
-        "\\bprompting\\b"
+        "\\bprompting\\b",
+        "these prompts",
+        "masked prompt"
       ]
     },
     "skill",
@@ -38,11 +40,32 @@
     "secret",
     "orca",
     "emoji",
-    "model",
-    "merge",
+    {
+      "term": "model",
+      "except": [
+        "speech model",
+        "safety model"
+      ]
+    },
+    {
+      "term": "merge",
+      "except": [
+        "Merges repeats"
+      ]
+    },
     "workspace",
     "repo",
-    { "term": "issue", "except": ["[Ff]ix the issue"] },
+    {
+      "term": "issue",
+      "except": [
+        "[Ff]ix the issue",
+        "[Nn]etwork issue",
+        "[Cc]onnection issue",
+        "both issues",
+        "spacing issues",
+        "if the issue continues"
+      ]
+    },
     "diff",
     "markdown",
     "runtime"
