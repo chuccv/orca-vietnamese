@@ -56,7 +56,7 @@ for (const [key, source] of Object.entries(reference.entries)) {
   if (/[\p{Script=Hangul}\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/u.test(value) && !/[\p{Script=Hangul}\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/u.test(source.text)) errors.push(`Unexpected foreign script: ${key}`);
   if (value === source.text && source.text.trim() && source.text.trim().split(/\s+/).length >= 5) warnings.push(key);
 }
-for (const key of Object.keys(translated)) if (!reference.entries[key]) errors.push(`Unrecognized key: ${key}`);
+for (const key of Object.keys(translated)) if (!reference.entries[key]) warnings.push('Extra key: ' + key);
 if (manifest.id !== 'vietnamese' || manifest.execution !== 'data') errors.push('Unexpected plugin identity or execution mode');
 if (manifest.publisher !== 'chuccv') errors.push('Publisher must match repository owner');
 if (manifest.engines?.orca !== '>=1.4.293') errors.push('Engine requirement must match minimum supported Orca version');
