@@ -58,8 +58,8 @@ for (const [key, source] of Object.entries(reference.entries)) {
 }
 for (const key of Object.keys(translated)) if (!reference.entries[key]) errors.push(`Unrecognized key: ${key}`);
 if (manifest.id !== 'vietnamese' || manifest.execution !== 'data') errors.push('Unexpected plugin identity or execution mode');
-if (manifest.publisher !== undefined) errors.push('Remove deprecated publisher field');
-if (manifest.engines?.orca !== `>=${reference.version}`) errors.push('Engine requirement must match catalog baseline');
+if (manifest.publisher !== 'chuccv') errors.push('Publisher must match repository owner');
+if (manifest.engines?.orca !== '>=1.4.293') errors.push('Engine requirement must match minimum supported Orca version');
 if (manifest.contributes?.languagePacks?.[0]?.path !== 'locales/vi-VN.json') errors.push('Invalid language pack path');
 console.log(JSON.stringify({ version: manifest.version, orcaBaseline: reference.version, referenceKeys: Object.keys(reference.entries).length, translatedKeys: Object.keys(translated).length, errors: errors.length, warnings: warnings.length }, null, 2));
 if (errors.length) { console.error(errors.slice(0, 80).join('\n')); process.exitCode = 1; }

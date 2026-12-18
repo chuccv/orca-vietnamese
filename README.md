@@ -2,7 +2,9 @@
 
 Gói ngôn ngữ tiếng Việt cho Orca. Giao diện tự nhiên dành cho lập trình viên Việt Nam, giữ nguyên thuật ngữ kỹ thuật quen thuộc (agent, worktree, commit, prompt, skill, hook, workspace, repo...).
 
-- Bản chuẩn: Orca 1.4.312.
+- Tương thích: Orca 1.4.293 trở lên (bản chuẩn 1.4.312).
+  - Trước 1.4.245: giới hạn 20.000 khóa, catalog hiện có 29.013 khóa nên không tải được.
+  - 1.4.245–1.4.292: Orca tính độ phủ trên catalog tiếng Anh rút gọn của main process (dưới 80%), nên gói bị ẩn khỏi mục chọn ngôn ngữ.
 - Chỉ dữ liệu: không chạy mã, không xin quyền truy cập.
 - Cài đặt: Settings → Plugins → Add plugin → From a Git URL (hoặc chọn thư mục local), sau đó chọn **Tiếng Việt** ở Settings → Appearance → Language.
 
