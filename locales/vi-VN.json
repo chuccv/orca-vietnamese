@@ -1580,7 +1580,8 @@
       "reasoningEffort": "Mức nỗ lực suy luận",
       "search": {
         "duration": "thời lượng"
-      }
+      },
+      "permissionOwnShort": "Cài đặt riêng"
     },
     "followSymlinkedDirectoriesKeywords": {
       "symlink": "symlink",
@@ -2256,7 +2257,14 @@
       "queueFollowUpsDescription": "Bật: tin nhắn bạn gửi khi bot đang làm việc sẽ chờ đến khi nó xong. Tắt: bot nhận tin ở bước tiếp theo. Tin nhắn Slack không bị ảnh hưởng.",
       "askNewHomeChat": "Hỏi trước khi tạo Home Chat mới",
       "askNewHomeChatDescription": "Xác nhận trước khi Home Chat mới thay thế cuộc trò chuyện mà bot đang mang.",
-      "permissionSameAsChatsDescription": "Bắt đầu như mọi chat mới, theo cài đặt quyền của chat bạn."
+      "permissionSameAsChatsDescription": "Bắt đầu như mọi chat mới, theo cài đặt quyền của chat bạn.",
+      "permissionDefaultShort": "Mặc định",
+      "permissionDefaultTooltip": "Từ Cài đặt → Agents",
+      "permissionDefaultTooltipFallback": "Từ Cài đặt → Agents. {{agent}} không có {{configured}}, nên bắt đầu ở {{mode}}.",
+      "permissionDefaultTooltipFallbackOnHost": "Từ Cài đặt → Agents trên {{host}}. {{agent}} không có {{configured}}, nên bắt đầu ở {{mode}}.",
+      "permissionDefaultTooltipOnHost": "Từ Cài đặt → Agents trên {{host}}",
+      "permissionHostOffline": "{{host}} ngoại tuyến",
+      "permissionUnknown": "Không rõ"
     },
     "windowMaterial": {
       "description": "Thứ hiển thị phía sau terminal trong mờ. Cần khởi động lại.",
@@ -6262,7 +6270,8 @@
             "7f451a3e2c": "Không thể bỏ qua gợi ý dọn dẹp",
             "9cc26c019d": "Gỡ",
             "a9957007eb": "Bỏ qua {{value0}}",
-            "bef0adef9b": "Branch"
+            "bef0adef9b": "Branch",
+            "191f0bc98e": "Đóng"
           },
           "backgroundRemoval": {
             "skippedAncestor": "Đã bỏ qua vì không thể xóa một workspace lồng nhau.",
@@ -29304,7 +29313,8 @@
       "caption": "Ai có thể hỏi",
       "addPeople": "Thêm người",
       "removeAllPrompt": "Gỡ tất cả {{count}}?",
-      "addSelected": "Thêm {{count}}"
+      "addSelected": "Thêm {{count}}",
+      "you": "Bạn"
     },
     "deepLink": {
       "missing": "Cuộc trò chuyện đó không mở trên máy này.",
@@ -29621,7 +29631,8 @@
       "actions": "Thao tác của {{name}}",
       "reconnecting": "Đang kết nối lại…",
       "credentialsUnreadable": "Không thể đọc thông tin xác thực",
-      "failedToStart": "Khởi động thất bại"
+      "failedToStart": "Khởi động thất bại",
+      "howToAsk": "Cách hỏi"
     },
     "webhooks": {
       "hookCount": "{{count}} hook",
@@ -31162,7 +31173,8 @@
       "updateServer": "Hãy cập nhật Orca trên máy chủ để đăng nhập vào ứng dụng",
       "updateHostShort": "Cập nhật Orca trên {{host}}",
       "updateServerShort": "Cập nhật Orca trên máy chủ",
-      "enterKey": "Nhập key"
+      "enterKey": "Nhập key",
+      "keyMissing": "Key đã lưu bị thiếu"
     },
     "handToBot": {
       "cantMove": "{{name}} không thể chuyển xuống dưới {{bot}} từ đây.",
@@ -31424,7 +31436,8 @@
       "boundProject": "Project đã liên kết",
       "boundProjectDetail": "Tùy chọn. Để trống để giữ bot này là bot thư mục độc lập.",
       "standaloneBot": "Không có (độc lập)",
-      "secretGrantDetail": "Cho phép bot này dùng secret của project trong các lần chạy được chủ sở hữu duyệt."
+      "secretGrantDetail": "Cho phép bot này dùng secret của project trong các lần chạy được chủ sở hữu duyệt.",
+      "thisComputerDetail": "Máy này"
     },
     "items": {
       "activity": {
@@ -33027,11 +33040,22 @@
   "perfNotices": {
     "disk": {
       "description": "Tìm các workspace bạn không còn cần trong Cài đặt > Dọn dẹp workspace.",
-      "reviewOld": "Xem lại workspace cũ"
+      "reviewOld": "Xem lại workspace cũ",
+      "title": "Ổ đĩa của bạn gần đầy"
     },
     "orcaChatHistory": {
       "description": "Các chat đã lưu của bạn dùng {{size}}. Hãy xóa chat từ các workspace đã xóa để giải phóng dung lượng.",
-      "title": "Giải phóng dung lượng từ các chat cũ"
+      "title": "Giải phóng dung lượng từ các chat cũ",
+      "review": "Xem lại cài đặt"
+    },
+    "dontShowAgain": "Không hiển thị lại",
+    "hiddenTabs": {
+      "descriptionOneHour_one": "Bạn có {{count}} tab chưa xem quá một giờ. Bật Memory Saver để giải phóng bộ nhớ của tab.",
+      "descriptionOneHour_other": "Bạn có {{count}} tab chưa xem quá một giờ. Bật Memory Saver để giải phóng bộ nhớ của chúng.",
+      "description_one": "Bạn có {{count}} tab chưa xem quá {{hours}} giờ. Bật Memory Saver để giải phóng bộ nhớ của tab.",
+      "description_other": "Bạn có {{count}} tab chưa xem quá {{hours}} giờ. Bật Memory Saver để giải phóng bộ nhớ của chúng.",
+      "title": "Lưu bộ nhớ từ các tab không hoạt động",
+      "turnOnMemorySaver": "Bật Memory Saver"
     }
   },
   "projectSetup": {
