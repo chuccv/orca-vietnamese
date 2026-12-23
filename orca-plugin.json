@@ -4,7 +4,7 @@
   "id": "vietnamese",
   "publisher": "chuccv",
   "name": "Tiếng Việt cho Orca",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "license": "MIT",
   "repository": "https://github.com/chuccv/orca-vietnamese",
   "description": "Gói ngôn ngữ tiếng Việt cho Orca: giao diện tự nhiên cho lập trình viên, giữ nguyên thuật ngữ kỹ thuật. Chỉ dữ liệu, không chạy mã và không cần quyền truy cập.",
