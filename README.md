@@ -6,6 +6,8 @@ Gói ngôn ngữ tiếng Việt cho [Orca](https://github.com/stablyai/orca), ap
 
 *Vietnamese language pack for Orca. Data only: runs no code and asks for no permissions.*
 
+![Orca chạy với giao diện tiếng Việt](docs/screenshot.png)
+
 ## Cài đặt
 
 ```sh
