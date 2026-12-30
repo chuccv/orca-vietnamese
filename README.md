@@ -8,6 +8,8 @@ Gói ngôn ngữ tiếng Việt cho [Orca](https://github.com/stablyai/orca), ap
 
 ![Orca chạy với giao diện tiếng Việt](docs/screenshot.png)
 
+![Trang Cài đặt bằng tiếng Việt](docs/settings.png)
+
 ## Cài đặt
 
 ```sh
