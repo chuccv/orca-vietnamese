@@ -58,6 +58,7 @@ for (const [key, source] of Object.entries(reference.entries)) {
   if (value === source.text && source.text.trim() && source.text.trim().split(/\s+/).length >= 5) warnings.push(key);
 }
 for (const key of Object.keys(translated)) if (!reference.entries[key]) warnings.push('Extra key: ' + key);
+if (fs.statSync(path.join(root, 'locales/vi-VN.json')).size > 2 * 1024 * 1024) errors.push('Language file exceeds 2 MiB: the marketplace holds it for size review');
 if (manifest.id !== 'vietnamese' || manifest.execution !== 'data') errors.push('Unexpected plugin identity or execution mode');
 if (manifest.publisher !== 'chuccv') errors.push('Publisher must match repository owner');
 if (manifest.engines?.orca !== '>=1.4.293') errors.push('Engine requirement must match minimum supported Orca version');
