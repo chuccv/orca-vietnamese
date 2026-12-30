@@ -26,6 +26,7 @@ function flatten(node, prefix = '', result = {}) {
   return result;
 }
 const translated = flatten(catalog);
+reference.entries = Object.fromEntries(Object.entries(flatten(reference.entries)).map(([key, text]) => [key, { text }]));
 const tokens = text => [...text.matchAll(/\{\{[^{}]+\}\}|\$\{[^{}]+\}|(?<!\{)\{[A-Za-z_][\w.:-]*\}(?!\})|%[sdif]/g)].map(m => m[0]).sort().join('|');
 const forbidden = /[\u0000-\u0009\u000b-\u001f\u007f-\u009f\u2028\u2029\ufeff]|\p{Bidi_Control}/u;
 const stripLiterals = s => s.replace(/`[^`]*`/g, '').replace(/<[^>]*>/g, '').replace(/\{\{[^}]*\}\}|\$\{[^}]*\}|\{[A-Za-z_][\w.:-]*\}/g, '');
